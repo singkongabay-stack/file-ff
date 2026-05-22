@@ -1,0 +1,141 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Fire Style</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }body {
+  background: linear-gradient(135deg, #111, #1f1f1f, #ff6a00);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  color: white;
+}
+
+.container {
+  width: 90%;
+  max-width: 420px;
+  background: rgba(0,0,0,0.75);
+  border: 2px solid orange;
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 0 25px rgba(255, 106, 0, 0.7);
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    box-shadow: 0 0 10px orange;
+  }
+  to {
+    box-shadow: 0 0 30px #ff8800;
+  }
+}
+
+h1 {
+  font-size: 38px;
+  color: orange;
+  margin-bottom: 15px;
+  text-shadow: 0 0 10px orange;
+}
+
+p {
+  color: #ddd;
+  margin-bottom: 25px;
+  font-size: 15px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: orange;
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 12px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: white;
+  transform: scale(1.05);
+  box-shadow: 0 0 20px orange;
+}
+
+.card {
+  margin-top: 25px;
+  padding: 15px;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 12px;
+  background: rgba(255,255,255,0.05);
+}
+
+.nickname {
+  color: orange;
+  font-weight: bold;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.id {
+  color: #ccc;
+  font-size: 14px;
+}
+
+.effect {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  background: rgba(255, 106, 0, 0.15);
+  border-radius: 50%;
+  filter: blur(60px);
+  animation: move 8s infinite alternate;
+}
+
+.effect:nth-child(1) {
+  top: -50px;
+  left: -50px;
+}
+
+.effect:nth-child(2) {
+  bottom: -50px;
+  right: -50px;
+}
+
+@keyframes move {
+  from {
+    transform: translateY(0px);
+  }
+  to {
+    transform: translateY(40px);
+  }
+}
+
+  </style>
+</head>
+<body>
+  <div class="effect"></div>
+  <div class="effect"></div>  <div class="container">
+    <h1>FREE FIRE</h1>
+    <p>Website sederhana bertema Free Fire dengan tampilan keren dan animasi glow.</p><a href="#" class="btn" onclick="showAlert()">MASUK GAME</a>
+
+<div class="card">
+  <div class="nickname">ELL PRILLY</div>
+  <div class="id">ID: 1111426310</div>
+</div>
+
+  </div>  <script>
+    function showAlert() {
+      alert('Selamat datang di Free Fire Style Website!');
+    }
+  </script></head>
+</html>
